@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Dev Physics Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation (same structure, active on Courses) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-atom"></i>
+                <span>Dev Physics</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="courses.html" class="nav-link active">Courses</a></li>
+                <li><a href="admission.html" class="nav-link">Admission</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="notes.html" class="nav-link">Notes</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Courses -->
+    <section class="hero-courses">
+        <div class="container">
+            <h1 class="hero-title">Our <span class="gradient-text">Courses</span></h1>
+            <p class="hero-subtitle">Choose from our comprehensive physics programs designed for all levels</p>
+        </div>
+    </section>
+
+    <!-- All Courses -->
+    <section class="all-courses">
+        <div class="container">
+            <div class="courses-filter">
+                <button class="filter-btn active" data-filter="all">All Courses</button>
+                <button class="filter-btn" data-filter="foundation">Foundation</button>
+                <button class="filter-btn" data-filter="advanced">Advanced</button>
+                <button class="filter-btn" data-filter="competitive">Competitive</button>
+            </div>
+            
+            <div class="courses-grid">
+                <div class="course-card" data-category="foundation">
+                    <div class="course-image">
+                        <img src="assets/images/course1.jpg" alt="Mechanics">
+                        <div class="course-category">Foundation</div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Classical Mechanics</h3>
+                        <div class="course-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9 (245)</span>
+                        </div>
+                        <p>Master Newton's laws, work-energy theorem, and rotational dynamics</p>
+                        <div class="course-footer">
+                            <div>
+                                <span class="price">₹4,999</span>
+                                <span class="old-price">₹7,999</span>
+                            </div>
+                            <a href="#" class="btn btn-sm">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Add 7 more course cards with different content -->
+                <div class="course-card" data-category="advanced">
+                    <div class="course-image">
+                        <img src="assets/images/course2.jpg" alt="Quantum">
+                        <div class="course-category">Advanced</div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Quantum Physics</h3>
+                        <div class="course-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>4.8 (189)</span>
+                        </div>
+                        <p>Wave-particle duality, Schrödinger equation, quantum tunneling</p>
+                        <div class="course-footer">
+                            <div>
+                                <span class="price">₹7,999</span>
+                                <span class="old-price">₹12,999</span>
+                            </div>
+                            <a href="#" class="btn btn-sm">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as above) -->
+    <footer class="footer">
+        <!-- Same footer content -->
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
